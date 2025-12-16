@@ -1,116 +1,116 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Sabba%20Hossain&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141e30,50:243b55,100:141e30&height=230&section=header&text=Rumon%20Hossain&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 </p>
 
 <h3 align="center">
-  Full-Stack Web Developer (MERN) • 
+  WordPress Developer • Elementor & Elementor Pro Expert • Template Specialist
 </h3>
 
 <p align="center">
-  <a href="https://github.com/sabba1010">
-    <img src="https://komarev.com/ghpvc/?username=sabba1010&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://github.com/your-github-username">
+    <img src="https://komarev.com/ghpvc/?username=your-github-username&label=Profile%20Views&color=0e75b6&style=flat" />
   </a>
 </p>
 
 ---
 
-##  About Me
+## 👋 About Me
 
-I’m a **passionate Full-Stack Web Developer** focused on building **scalable, clean, and user-centric web applications**.  
-Currently sharpening my skills through , with strong hands-on MERN experience.
+I’m **Rumon**, a **professional WordPress Developer** with strong expertise in  
+**Elementor, Elementor Pro, and custom WordPress templates**.
 
--  **Daffodil Polytechnic Institute**
--  Learning **Advanced MERN & System Design Basics**
--  Strong in **Problem Solving & Clean Code**
--  Goal: **Industry-Ready Full-Stack Engineer**
--  Email: **sabbahossain@gmail.com**
+I focus on building **high-converting, fast, and pixel-perfect websites** for businesses, agencies, and personal brands.
 
----
-
-##  Tech Expertise
-
-###  Current Stack 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,next,ts,tailwind,node,express,mongodb&theme=dark" />
-</p>
-
-**Frontend**
-- React.js, Next.js (App Router basics)
-- JavaScript (ES6+), TypeScript (ongoing)
-- Tailwind CSS, Responsive UI
-
-**Backend**
-- Node.js, Express.js
-- REST API Design
-- JWT Authentication
-- Firebase Authentication
-
-**Database**
-- MongoDB (CRUD, Aggregation)
+- 💼 WordPress Developer & Elementor Expert  
+- 🎨 Landing Page, Business Website & eCommerce Specialist  
+- ⚙️ Custom Template & Theme Customization Expert  
+- 🚀 Performance, SEO & Mobile Responsive Focus  
+- 📍 Based in Bangladesh  
+- 📧 Email: **your@email.com**
 
 ---
 
-###  Tools & Workflow
+## 🛠️ Tech Expertise
 
+### 🚀 Core Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=wordpress,php,html,css,js,mysql&theme=dark" />
 </p>
 
-- Git & GitHub (team workflow)
-- Vercel Deployment
-- Clean project structure & documentation
+**WordPress**
+- Custom WordPress Website Development  
+- Theme Customization & Child Theme  
+- Plugin Setup & Configuration  
+- Speed Optimization & Security  
+
+**Elementor**
+- Elementor & Elementor Pro Expert  
+- Custom Layout & Responsive Design  
+- Dynamic Content (ACF, CPT)  
+- Template Kit Development  
+
+**eCommerce**
+- WooCommerce Store Setup  
+- Product Pages & Checkout Optimization  
+- Payment Gateway Integration  
 
 ---
 
-###  Long-Term Stack (Roadmap)
-
+### 🔧 Tools & Workflow
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=redux,postgres,prisma,docker&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
 </p>
 
-- Redux Toolkit
-- PostgreSQL + Prisma
-- Docker & DevOps basics
+- Git & GitHub  
+- Figma to WordPress  
+- Clean UI/UX & Structured Workflow  
+- Client-Oriented Development  
 
 ---
 
-##  GitHub Analytics
+### 📈 Learning & Growth (Roadmap)
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabba1010&theme=github_dark" />
+  <img src="https://skillicons.dev/icons?i=react,tailwind,linux,docker&theme=dark" />
+</p>
+
+- Advanced WordPress Development  
+- Custom Plugin Development  
+- Web Security Basics  
+- Modern UI/UX Practices  
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=your-github-username&theme=github_dark" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sabba1010&theme=github_dark" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sabba1010&theme=github_dark" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sabba1010&theme=github_dark" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sabba1010&theme=github_dark&utcOffset=6" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=your-github-username&theme=github_dark" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=your-github-username&theme=github_dark" width="48%" />
 </p>
 
 ---
 
-##  Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sabba-hossain">
+  <a href="https://www.linkedin.com/in/your-linkedin">
     <img src="https://img.shields.io/badge/LinkedIn-Professional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:sabbahossain@gmail.com">
+  <a href="mailto:your@email.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/sabba1010">
+  <a href="https://github.com/your-github-username">
     <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-
-
 <p align="center">
-  <i>“Consistency builds mastery.”</i>
+  <i>“Design. Performance. Conversion.”</i>
 </p>
