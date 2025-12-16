@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141e30,50:243b55,100:141e30&height=230&section=header&text=Rumon%20Hossain&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Rumon%20Hossain&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 </p>
 
 <h3 align="center">
@@ -17,80 +17,73 @@
 
 ## 👋 About Me
 
-I’m **Rumon**, a **professional WordPress Developer** with strong expertise in  
-**Elementor, Elementor Pro, and custom WordPress templates**.
+I’m **Rumon**, a **Professional WordPress Developer** specializing in  
+**Elementor, Elementor Pro, and custom WordPress template development**.
 
-I focus on building **high-converting, fast, and pixel-perfect websites** for businesses, agencies, and personal brands.
+I help businesses build **fast, secure, and conversion-focused WordPress websites** with clean UI and responsive design.
 
 - 💼 WordPress Developer & Elementor Expert  
-- 🎨 Landing Page, Business Website & eCommerce Specialist  
-- ⚙️ Custom Template & Theme Customization Expert  
-- 🚀 Performance, SEO & Mobile Responsive Focus  
+- 🎨 Landing Page, Business Website & Blog Specialist  
+- 🧩 Template Kit & Theme Customization Expert  
+- ⚡ Speed Optimization & SEO Friendly Setup  
 - 📍 Based in Bangladesh  
 - 📧 Email: **your@email.com**
 
 ---
 
-## 🛠️ Tech Expertise
+## 🛠️ WordPress Expertise
 
 ### 🚀 Core Skills
 <p align="center">
   <img src="https://skillicons.dev/icons?i=wordpress,php,html,css,js,mysql&theme=dark" />
 </p>
 
-**WordPress**
+### 🔹 WordPress
 - Custom WordPress Website Development  
 - Theme Customization & Child Theme  
-- Plugin Setup & Configuration  
-- Speed Optimization & Security  
+- Plugin Installation & Configuration  
+- Website Security & Backup Setup  
 
-**Elementor**
-- Elementor & Elementor Pro Expert  
-- Custom Layout & Responsive Design  
-- Dynamic Content (ACF, CPT)  
-- Template Kit Development  
+### 🔹 Elementor / Elementor Pro
+- Pixel-Perfect Elementor Design  
+- Responsive Layout (Mobile, Tablet, Desktop)  
+- Custom Headers, Footers & Dynamic Sections  
+- Template Kit Creation  
 
-**eCommerce**
-- WooCommerce Store Setup  
-- Product Pages & Checkout Optimization  
+### 🔹 WooCommerce
+- Full WooCommerce Store Setup  
+- Product, Cart & Checkout Page Design  
 - Payment Gateway Integration  
+- Speed & UX Optimization  
 
 ---
 
-### 🔧 Tools & Workflow
+## ⚙️ Tools & Workflow
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
 </p>
 
 - Git & GitHub  
-- Figma to WordPress  
-- Clean UI/UX & Structured Workflow  
-- Client-Oriented Development  
+- Figma / PSD to WordPress  
+- Clean UI/UX Workflow  
+- Client-Focused Development  
 
 ---
 
-### 📈 Learning & Growth (Roadmap)
+## 📈 Optimization & Performance
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,linux,docker&theme=dark" />
-</p>
-
-- Advanced WordPress Development  
-- Custom Plugin Development  
-- Web Security Basics  
-- Modern UI/UX Practices  
+- Website Speed Optimization (Core Web Vitals)  
+- Image & Asset Optimization  
+- SEO-Ready Structure  
+- Malware Protection & Hardening  
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=your-github-username&theme=github_dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=your-github-username&theme=github_dark" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=your-github-username&theme=github_dark" width="48%" />
 </p>
 
 ---
@@ -105,12 +98,12 @@ I focus on building **high-converting, fast, and pixel-perfect websites** for bu
     <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/your-github-username">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-WordPress%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <i>“Design. Performance. Conversion.”</i>
+  <i>“WordPress is not just a CMS, it’s a powerful business tool.”</i>
 </p>
